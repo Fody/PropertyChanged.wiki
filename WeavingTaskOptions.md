@@ -1,0 +1,22 @@
+#summary Weaving Task Options
+#labels Featured
+
+=== EventInvokerNames ===
+
+Used to change the name of the method that fires the notify event.
+This is a string that accepts multiple values in a comma separated form.
+
+*Optional. Defaults to "OnPropertyChanged, NotifyOfPropertyChange, RaisePropertyChanged, NotifyPropertyChanged, NotifyChanged"*
+
+For example
+
+{{{
+<?xml version="1.0" encoding="utf-8" ?>
+<Weavers>
+  <PropertyChanged EventInvokerNames="NotifyPropertyChanged"/>
+</Weavers>
+}}}
+
+*Note: For most tool-kits you actually do not need to set `EventInvokerNames` as the default covers most common tool-kits.*
+
+*See [SupportedToolkits]*
