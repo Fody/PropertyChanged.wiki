@@ -1,67 +1,60 @@
 #summary On_PropertyName_Changed.
 
-= Introduction =
+# Introduction
 
 Allows having a "similar named" method called when a property is set
 
-= Details =
+# Details
 
 *Your code*
 
-{{{
-public class Person : INotifyPropertyChanged
-{
-    public event PropertyChangedEventHandler PropertyChanged;
-
-    public string Name { get; set; }
-
-    public void OnNameChanged()
+    public class Person : INotifyPropertyChanged
     {
+      public event PropertyChangedEventHandler PropertyChanged;
+
+      public string Name { get; set; }
+
+      public void OnNameChanged()
+      {
         Debug.WriteLine("Name Changed");
+      }
     }
-}
-}}}
 
 *What gets compile*
 
 Note the call to OnNameChanged injected in the set of the property.
 
-{{{
-public class Person : INotifyPropertyChanged
-{
-
-    public event PropertyChangedEventHandler PropertyChanged;
-
-    string name;
-    public string Name
+    public class Person : INotifyPropertyChanged
     {
+      public event PropertyChangedEventHandler PropertyChanged;
+
+      string name;
+
+      public string Name
+      {
         get { return name; }
         set
         {
-            if (value != name)
-            {
-                name = value;
-                OnNameChanged();
-                OnPropertyChanged("Name");
-            }
+          if (value != name)
+          {
+            name = value;
+            OnNameChanged();
+            OnPropertyChanged("Name");
+          }
         }
-    }
+      }
 
-    public void OnNameChanged()
-    {
+      public void OnNameChanged()
+      {
         Debug.WriteLine("Name Changed");
-    }
+      }
 
-
-    public virtual void OnPropertyChanged(string propertyName)
-    {
+      public virtual void OnPropertyChanged(string propertyName)
+      {
         var propertyChanged = PropertyChanged;
         if (propertyChanged != null)
         {
-            propertyChanged(this, new PropertyChangedEventArgs(propertyName));
+          propertyChanged(this, new PropertyChangedEventArgs(propertyName));
         }
+      }
     }
-}
-
-
-}}}
