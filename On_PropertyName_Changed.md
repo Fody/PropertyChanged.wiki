@@ -1,12 +1,6 @@
-#summary On_PropertyName_Changed.
-
-# Introduction
-
 Allows having a "similar named" method called when a property is set
 
-# Details
-
-*Your code*
+## Your code
 
     public class Person : INotifyPropertyChanged
     {
@@ -20,7 +14,7 @@ Allows having a "similar named" method called when a property is set
       }
     }
 
-*What gets compile*
+## What gets compile
 
 Note the call to OnNameChanged injected in the set of the property.
 

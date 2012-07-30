@@ -1,6 +1,3 @@
-#summary Intercepting calls to OnPropertyChanged
-#labels Featured
-
 ## Introduction
 
 Sometimes it is helpful to be able to intercept call to OnPropertyChanged. For example

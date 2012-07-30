@@ -1,5 +1,4 @@
-#summary Release Notes
-#labels Featured
+** Note: These are old release notes. For updated notes see [Milestones](https://github.com/SimonCropp/PropertyChanged/issues/milestones?state=closed) **
 
 === 1.25.0.0 (02 June 2012) ===
 

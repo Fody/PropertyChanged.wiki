@@ -1,21 +1,40 @@
-#summary Supported Toolkits
-
-= Introduction =
-
 There are several toolkits for which the `EventInvokerName` is derived. For these toolkits it is not necessary to set the `EventInvokerNames` property of the `WeavingTask`.
 
-*Note*: Any toolkit that exposes a string based event invoker can be supported by configuring *EventInvokerNames*. See WeavingTaskOptions.
+*Note*: Any toolkit that exposes a string based event invoker can be supported by configuring `EventInvokerNames`. See [WeavingTaskOptions].
 
-= Details =
+## Details 
 
-|| *Toolkit* || *Base Class* || *EventInvokerName used* ||
-|| [http://caliburnmicro.codeplex.com/ Caliburn Micro] || Caliburn.Micro.PropertyChangedBase || NotifyOfPropertyChange ||
-|| [http://caliburn.codeplex.com/ Caliburn] || Caliburn.PresentationFramework.PropertyChangedBase || NotifyOfPropertyChange ||
-|| [http://catel.codeplex.com/ Catel] || See http://catelfody.codeplex.com/ ||  ||
-|| [http://jounce.codeplex.com/ Jounce] || Jounce.Core.Model.BaseNotify || RaisePropertyChanged ||
-|| [http://jounce.codeplex.com/ Jounce] || Jounce.Core.ViewModel.BaseViewModel || RaisePropertyChanged ||
-|| [http://compositewpf.codeplex.com/ Prism] || Microsoft.Practices.Prism.ViewModel.NotificationObject || RaisePropertyChanged ||
-|| [http://cinch.codeplex.com/ Cinch] || Cinch.ViewModelBase || NotifyPropertyChanged ||
-|| [http://mvvmlight.codeplex.com/ MVVMLight] || GalaSoft.MvvmLight.ObservableObject || RaisePropertyChanged ||
-|| [http://mvvmlight.codeplex.com/ MVVMLight] || GalaSoft.MvvmLight.ViewModelBase || RaisePropertyChanged ||
-|| [http://wp7essentials.codeplex.com/ Windows Phone Essentials] || WindowsPhoneEssentials.ComponentModel.NotifyPropertyChanged || OnPropertyChanged ||
+### [Caliburn Micro](http://caliburnmicro.codeplex.com/) 
+
+ * For `Caliburn.Micro.PropertyChangedBase` uses `NotifyOfPropertyChange` 
+
+### [Caliburn](http://caliburn.codeplex.com/)
+
+ * For `Caliburn.PresentationFramework.PropertyChangedBase` uses `NotifyOfPropertyChange`
+
+### [Catel](http://catel.codeplex.com/)
+ 
+ * For `Catel.Data.DataObjectBase` uses `RaisePropertyChanged`
+ * For `Catel.Data.ObservableObject` uses `RaisePropertyChanged`
+
+### [Jounce](http://jounce.codeplex.com/)
+ 
+ * For `Jounce.Core.Model.BaseNotify` uses `RaisePropertyChanged` 
+ * For `Jounce.Core.ViewModel.BaseViewModel` uses `RaisePropertyChanged` 
+ 
+### [Prism](http://compositewpf.codeplex.com/) 
+
+ * For `Microsoft.Practices.Prism.ViewModel.NotificationObject` uses `RaisePropertyChanged`
+
+### [Cinch](http://cinch.codeplex.com/)
+ 
+ * For `Cinch.ViewModelBase` uses `NotifyPropertyChanged`
+
+### [MVVMLight](http://mvvmlight.codeplex.com/) 
+ 
+ * For `GalaSoft.MvvmLight.ObservableObject` uses `RaisePropertyChanged`
+ * For `GalaSoft.MvvmLight.ViewModelBase` uses `RaisePropertyChanged`
+
+### [Windows Phone Essentials](http://wp7essentials.codeplex.com/)
+
+ * For `WindowsPhoneEssentials.ComponentModel.NotifyPropertyChanged` uses `OnPropertyChanged`

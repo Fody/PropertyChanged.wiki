@@ -1,6 +1,3 @@
-#summary Basic example usage
-
-
 ## Your code
 
     public class Person : INotifyPropertyChanged
