@@ -14,4 +14,4 @@ For example
 
 *Note: For most tool-kits you actually do not need to set `EventInvokerNames` as the default covers most common tool-kits.*
 
-*See [SupportedToolkits]*
+See: [SupportedToolkits]
