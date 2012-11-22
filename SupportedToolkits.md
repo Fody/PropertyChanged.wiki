@@ -27,7 +27,3 @@ There are several toolkits for which the `EventInvokerName` is derived. For thes
  
  * For `GalaSoft.MvvmLight.ObservableObject` uses `RaisePropertyChanged`
  * For `GalaSoft.MvvmLight.ViewModelBase` uses `RaisePropertyChanged`
-
-### [Windows Phone Essentials](http://wp7essentials.codeplex.com/)
-
- * For `WindowsPhoneEssentials.ComponentModel.NotifyPropertyChanged` uses `OnPropertyChanged`
