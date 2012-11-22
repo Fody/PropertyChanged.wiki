@@ -12,11 +12,8 @@ There are several toolkits for which the `EventInvokerName` is derived. For thes
 
  * For `Caliburn.PresentationFramework.PropertyChangedBase` uses `NotifyOfPropertyChange`
 
-### [Catel](http://catel.codeplex.com/)
+### [Catel](http://catel.codeplex.com/) See [Catel Fody](http://catelfody.codeplex.com/)
  
- * For `Catel.Data.DataObjectBase` uses `RaisePropertyChanged`
- * For `Catel.Data.ObservableObject` uses `RaisePropertyChanged`
-
 ### [Jounce](http://jounce.codeplex.com/)
  
  * For `Jounce.Core.Model.BaseNotify` uses `RaisePropertyChanged` 
