@@ -8,10 +8,6 @@ There are several toolkits for which the `EventInvokerName` is derived. For thes
 
  * For `Caliburn.Micro.PropertyChangedBase` uses `NotifyOfPropertyChange` 
 
-### [Caliburn](http://caliburn.codeplex.com/)
-
- * For `Caliburn.PresentationFramework.PropertyChangedBase` uses `NotifyOfPropertyChange`
-
 ### [Catel](http://catel.codeplex.com/) See [Catel Fody](http://catelfody.codeplex.com/)
  
 ### [Jounce](http://jounce.codeplex.com/)
