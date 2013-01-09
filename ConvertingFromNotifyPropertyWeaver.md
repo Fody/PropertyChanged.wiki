@@ -14,7 +14,7 @@ So version 2.1.0.0 of NotifyPropertyWeaver now has a built in warning to say it 
  5. Restart Visual Studio
  6. Select all project from step 1
  7. Enable Fody. `Project > Fody > Enable`
- 8. Add the PropertyChanged nuget package. Install-Package PropertyChanged.Fody
+ 8. Add the PropertyChanged nuget package. `Install-Package PropertyChanged.Fody`. See [Using the package manager console](http://docs.nuget.org/docs/start-here/using-the-package-manager-console) for more info. 
 
 Feature conversion. There is (almost) a one-to-one mapping of features between NotifyPropertyWeaver and PropertyChanged. Have a look through the doco https://github.com/SimonCropp/PropertyChanged/wiki/_pages. 
 
