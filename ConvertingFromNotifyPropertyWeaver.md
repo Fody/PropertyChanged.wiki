@@ -5,7 +5,7 @@ So recently [NotifyPropertyWeaver](https://github.com/SimonCropp/NotifyPropertyW
  * Fody has some performance improvements over NotifyPropertyWeaver. They were too complex to port into NotifyPropertyWeaver
  * Competing projects was confusing people approaching ILWeaving
 
-So version 2.1.0.0 of NotifyPropertyWeaver now has a build in warning to say it is deprecated and to move over to using Fody+PropertyChanged. Here are the steps to do that conversion.
+So version 2.1.0.0 of NotifyPropertyWeaver now has a built in warning to say it is deprecated and to move over to using Fody+PropertyChanged. Here are the steps to do that conversion.
 
  1. Select all project with NotifyPropertyWeaver installer
  2. Disable NotifyPropertyWeaver. `Project > NotifyPropertyWeaver > Disable`
