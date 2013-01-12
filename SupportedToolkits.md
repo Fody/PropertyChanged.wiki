@@ -1,6 +1,6 @@
 There are several toolkits for which the `EventInvokerName` is derived. For these toolkits it is not necessary to set the `EventInvokerNames` property of the `WeavingTask`.
 
-*Note*: Any toolkit that exposes a string based event invoker can be supported by configuring `EventInvokerNames`. See [WeavingTaskOptions].
+*Note*: Any toolkit that exposes a string based event invoker can be supported by configuring `EventInvokerNames`. See [Options].
 
 ## Details 
 
