@@ -7,7 +7,7 @@ So recently [NotifyPropertyWeaver](https://github.com/SimonCropp/NotifyPropertyW
 
 So version 2.1.0.0 of NotifyPropertyWeaver now has a built in warning to say it is deprecated and to move over to using Fody+PropertyChanged. Here are the steps to do that conversion.
 
- 1. Select all project with NotifyPropertyWeaver installer
+ 1. Select all project with NotifyPropertyWeaver installed
  2. Disable NotifyPropertyWeaver. `Project > NotifyPropertyWeaver > Disable`
  3. Uninstall NotifyPropertyWeaver. `Tools > Options > Installed > NotifyPropertyWeaver > Uninstall`
  4. Install [Fody](http://visualstudiogallery.msdn.microsoft.com/074a2a26-d034-46f1-8fe1-0da97265eb7a). 
