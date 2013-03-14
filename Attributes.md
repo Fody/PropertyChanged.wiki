@@ -1,3 +1,13 @@
+## ImplementPropertyChangedAttribute
+
+Allows the injection of the INotifyPropertyChanged interface.
+
+	[ImplementPropertyChanged]
+	public class Person 
+	{
+	    public string Name { get; set; }
+	}
+
 ## AlsoNotifyForAttribute 
 
 Allows the injection of notify code that points to a different property.
