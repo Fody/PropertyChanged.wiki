@@ -1,4 +1,4 @@
-If you want to notify for other properties there are two ways to go about it using [Attributes]. 
+If you want to notify for other properties there are two ways to go about it using [Attributes](Attributes)]. 
 
 However if you would like a more convention over configuration approach for many cases dependencies will be derived.
 
