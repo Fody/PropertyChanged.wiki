@@ -90,7 +90,7 @@ Often properties will be changed on a different thread to the UI. This is partic
 
 ## Property values
 
-If you want to get access to the property values without reflection you can use a similar approach to what is described in [BeforeAfter]. To achieve this change the signature of `PropertyChangedNotificationInterceptor.Intercept` to be as follows.
+If you want to get access to the property values without reflection you can use a similar approach to what is described in [BeforeAfter](BeforeAfter). To achieve this change the signature of `PropertyChangedNotificationInterceptor.Intercept` to be as follows.
 
     public static class PropertyChangedNotificationInterceptor
     {
