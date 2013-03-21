@@ -8,7 +8,7 @@ Assuming you added a reference to `PropertyChanged.dll` to get access to the not
 
 If you would prefer not to have any reference to `PropertyChanged.dll`, and you want to user the attribute approach to weaving you will need to implement your own attributes. 
 
-Note: Namespace, name and case is important. Not all attributes are required. See [Attributes] to work out what attributes you require.
+Note: Namespace, name and case is important. Not all attributes are required. See [Attributes](Attributes) to work out what attributes you require.
 
 ### `NotifyPropertyAttribute` 
 
