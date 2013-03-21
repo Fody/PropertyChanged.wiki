@@ -24,7 +24,7 @@ For example if you are using the Caliburn base class the following could be used
 
 So in all examples you can exchange "OnPropertyChanged" with whatever you have selected using `EventInvokerNames`.
 
-*Note: you actually do not need to set `EventInvokerNames` for Caliburn because it is automatically derived. See [SupportedToolkits]*
+*Note: you actually do not need to set `EventInvokerNames` for Caliburn because it is automatically derived. See [SupportedToolkits](SupportedToolkits)*
 
 ## Method Selection / Injection 
 
