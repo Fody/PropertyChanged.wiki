@@ -27,3 +27,7 @@ There are several toolkits for which the `EventInvokerName` is derived. For thes
  
  * For `GalaSoft.MvvmLight.ObservableObject` uses `RaisePropertyChanged`
  * For `GalaSoft.MvvmLight.ViewModelBase` uses `RaisePropertyChanged`
+
+### [ReactiveUI](http://www.reactiveui.net/)
+
+ * For `ReactiveUI.ReactiveObject` uses `raisePropertyChanged` 
