@@ -14,6 +14,8 @@ For example
 
 *Note: For most tool-kits you actually do not need to set `EventInvokerNames` as the default covers most common tool-kits.*
 
+See: [SupportedToolkits](SupportedToolkits)
+
 ## InjectOnPropertyNameChanged
 
 Used to control if the [On_PropertyName_Changed](On_PropertyName_Changed) feature is enable.
@@ -26,5 +28,3 @@ For example
 	<Weavers>
 	  <PropertyChanged InjectOnPropertyNameChanged='false'/>
 	</Weavers>
-
-See: [SupportedToolkits](SupportedToolkits)
