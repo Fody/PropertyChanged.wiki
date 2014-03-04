@@ -16,7 +16,7 @@ For example
 
 ## InjectOnPropertyNameChanged
 
-Used to control if the [On_PropertyName_Changed] feature is enable.
+Used to control if the [On_PropertyName_Changed](On_PropertyName_Changed) feature is enable.
 
 *Optional. Defaults to "true"*
 
