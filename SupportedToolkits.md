@@ -31,3 +31,7 @@ There are several toolkits for which the `EventInvokerName` is derived. For thes
 ### [ReactiveUI](http://www.reactiveui.net/)
 
  * For `ReactiveUI.ReactiveObject` uses `raisePropertyChanged` 
+
+### [MvvmCross](http://github.com/mvvmcross/mvvmcross)
+
+ * For `MvxNotifyPropertyChanged` uses `RaisePropertyChanged`
