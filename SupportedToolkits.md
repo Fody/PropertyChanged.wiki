@@ -34,4 +34,4 @@ There are several toolkits for which the `EventInvokerName` is derived. For thes
 
 ### [MvvmCross](http://github.com/mvvmcross/mvvmcross)
 
- * For `MvxNotifyPropertyChanged` uses `RaisePropertyChanged`
+ * For `Cirrious.MvvmCross.ViewModels.MvxNotifyPropertyChanged` uses `RaisePropertyChanged`
