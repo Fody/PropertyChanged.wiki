@@ -1,7 +1,7 @@
 Allows having a "similar named" method called when a property is set
 
 ## Your code
-
+```csharp
     public class Person : INotifyPropertyChanged
     {
       public event PropertyChangedEventHandler PropertyChanged;
@@ -13,11 +13,11 @@ Allows having a "similar named" method called when a property is set
         Debug.WriteLine("Name Changed");
       }
     }
+```
+## What gets compiled
 
-## What gets compile
-
-Note the call to OnNameChanged injected in the set of the property.
-
+Note the call to OnNameChanged injected in the setter of the property.
+```csharp
     public class Person : INotifyPropertyChanged
     {
       public event PropertyChangedEventHandler PropertyChanged;
@@ -52,3 +52,4 @@ Note the call to OnNameChanged injected in the set of the property.
         }
       }
     }
+```
