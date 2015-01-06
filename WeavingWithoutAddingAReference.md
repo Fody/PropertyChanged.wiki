@@ -43,3 +43,14 @@ Note: Namespace, name and case is important. Not all attributes are required. Se
 	        public DependsOnAttribute(string dependency, params string[] otherDependencies){}
 	    }
 	}
+
+
+### `DoNotNotifyAttribute` 
+
+	namespace PropertyChanged
+	{
+	    [AttributeUsage(AttributeTargets.Property | AttributeTargets.Field)]
+	    public class DoNotCheckEqualityAttribute : Attribute
+	    {
+	    }
+	}
