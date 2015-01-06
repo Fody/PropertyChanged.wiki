@@ -74,3 +74,7 @@ For Example below `IsChanged` will not be called when `FullName` is set.
 	
 	    public event PropertyChangedEventHandler PropertyChanged;
 	}
+
+## DoNotCheckEqualityAttribute
+
+Used to skip equality check for a given property.
