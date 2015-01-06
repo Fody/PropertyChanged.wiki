@@ -45,7 +45,7 @@ Note: Namespace, name and case is important. Not all attributes are required. Se
 	}
 
 
-### `DoNotNotifyAttribute` 
+### `DoNotCheckEqualityAttribute` 
 
 	namespace PropertyChanged
 	{
