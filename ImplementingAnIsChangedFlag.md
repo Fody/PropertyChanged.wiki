@@ -51,4 +51,4 @@ This can be done in the following way.
 
 You will notice that IsChanged is set to `true` inside the set of Name.
 
-Note that after "saving/persisting" the object it is you responsibility to set the IsChanged property back to false.
+Note that after "saving/persisting" the object it is your responsibility to set the IsChanged property back to false.
