@@ -28,3 +28,16 @@ For example
 	<Weavers>
 	  <PropertyChanged InjectOnPropertyNameChanged='false'/>
 	</Weavers>
+
+## CheckForEquality
+
+Used to control if equality checks should be created. If false, [EqualityChecking](equality checking) will be disabled for the project.
+
+*Optional. Defaults to "true"*
+
+For example
+
+	<?xml version="1.0" encoding="utf-8" ?>
+	<Weavers>
+	  <PropertyChanged CheckForEquality='false'/>
+	</Weavers>
