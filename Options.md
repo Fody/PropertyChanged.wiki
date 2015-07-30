@@ -31,7 +31,7 @@ For example
 
 ## CheckForEquality
 
-Used to control if equality checks should be created. If false, [EqualityChecking](equality checking) will be disabled for the project.
+Used to control if equality checks should be created. If false, [equality checking](EqualityChecking) will be disabled for the project.
 
 *Optional. Defaults to "true"*
 
