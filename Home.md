@@ -3,7 +3,7 @@
 * [EqualityChecking](https://github.com/Fody/PropertyChanged/wiki/EqualityChecking)
 * [EventInvokerSelectionInjection](https://github.com/Fody/PropertyChanged/wiki/EventInvokerSelectionInjection)
 * [ExampleUsage](https://github.com/Fody/PropertyChanged/wiki/ExampleUsage)
-* [ImplementingAnIsChangedFlag](https://github.com/Fody/PropertyChanged/wiki/ImplementingAnIsChangedFlag)
+* [ImplementingAnIsChangedFlag](https://github.com/Fody/PropertyChanged/wiki/Implementing-An-IsChanged-Flag)
 * [MVVMLightBroadcast](https://github.com/Fody/PropertyChanged/wiki/MVVMLightBroadcast)
 * [NotificationInterception](https://github.com/Fody/PropertyChanged/wiki/NotificationInterception)
 * [On_PropertyName_Changed](https://github.com/Fody/PropertyChanged/wiki/On_PropertyName_Changed)
