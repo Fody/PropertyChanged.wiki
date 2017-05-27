@@ -1,12 +1,7 @@
 ## ImplementPropertyChangedAttribute
 
-Allows the injection of the INotifyPropertyChanged interface.
+Deprecated as of version 2. Instead add `INotifyPropertyChanged` to the target class.
 
-	[ImplementPropertyChanged]
-	public class Person 
-	{
-	    public string Name { get; set; }
-	}
 
 ## AlsoNotifyForAttribute 
 
@@ -28,6 +23,7 @@ For example
 	    public string FullName { get; set; }
 	}
 
+
 ## DoNotNotifyAttribute
 
 Use this attribute to exclude a property or type from having notification injected.
@@ -41,6 +37,7 @@ For Example
 	    public string FamilyName { get; set; }
 	    public event PropertyChangedEventHandler PropertyChanged;
 	}
+
 
 ## DependsOnAttribute
 
@@ -60,6 +57,7 @@ For Example
 	    public string FullName { get; set; }
 	}
 
+
 ## DoNotSetChangedAttribute
 
 Used to ignore `IsChanged` for a given property.
@@ -74,6 +72,7 @@ For Example below `IsChanged` will not be called when `FullName` is set.
 	
 	    public event PropertyChangedEventHandler PropertyChanged;
 	}
+
 
 ## DoNotCheckEqualityAttribute
 
