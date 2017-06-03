@@ -1,6 +1,8 @@
-## ImplementPropertyChangedAttribute
+## AddINotifyPropertyChangedInterfaceAttribute
 
-Deprecated as of version 2. Instead add `INotifyPropertyChanged` to the target class.
+Specifies that the class will be marked with `INotifyPropertyChanged`. Note that all classes that implement `INotifyPropertyChanged` will have property notification injected irrespective of the use of this attribute. 
+
+**Raising an issue about "this attribute does not behave as expected" will result in a RTFM and the issue being closed.**
 
 
 ## AlsoNotifyForAttribute 
