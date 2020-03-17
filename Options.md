@@ -65,3 +65,33 @@ For example
   <PropertyChanged CheckForEqualityUsingBaseEquals='false'/>
 </Weavers>
 ```
+
+## SuppressWarnings
+
+Used to turn off build warnings from this weaver.
+
+*Optional. Defaults to "false"*
+
+For example
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Weavers>
+  <PropertyChanged SuppressWarnings='true'/>
+</Weavers>
+```
+
+## SuppressOnPropertyNameChangedWarning
+
+Used to turn off build warnings about mismatched [On_PropertyName_Changed](On_PropertyName_Changed) methods.
+
+*Optional. Defaults to "false"*
+
+For example
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Weavers>
+  <PropertyChanged SuppressOnPropertyNameChangedWarning='true'/>
+</Weavers>
+```
