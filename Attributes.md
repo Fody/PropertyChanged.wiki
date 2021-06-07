@@ -79,3 +79,26 @@ For Example below `IsChanged` will not be called when `FullName` is set.
 ## DoNotCheckEqualityAttribute
 
 Used to skip equality check for a given property.
+
+## OnChangeMethodAttribute
+
+Allows to specify the name of the method that will be called when the property changes.
+
+```csharp
+    public class Person : INotifyPropertyChanged
+    {
+      public event PropertyChangedEventHandler PropertyChanged;
+
+      [OnChangeMethod(nameof(OnMyNameChanged))]
+      public string Name { get; set; }
+
+      private void OnMyNameChanged()
+      {
+        Debug.WriteLine("Name changed");
+      }
+    }
+```
+
+## SuppressPropertyChangedWarningsAttribute
+
+Used to turn off build warnings about mismatched [On_PropertyName_Changed](On_PropertyName_Changed) methods.
