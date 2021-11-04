@@ -80,7 +80,7 @@ For Example below `IsChanged` will not be called when `FullName` is set.
 
 Used to skip equality check for a given property.
 
-## OnChangeMethodAttribute
+## OnChangedMethodAttribute
 
 Allows to specify the name of the method that will be called when the property changes.
 
@@ -89,7 +89,7 @@ Allows to specify the name of the method that will be called when the property c
     {
       public event PropertyChangedEventHandler PropertyChanged;
 
-      [OnChangeMethod(nameof(OnMyNameChanged))]
+      [OnChangedMethod(nameof(OnMyNameChanged))]
       public string Name { get; set; }
 
       private void OnMyNameChanged()
