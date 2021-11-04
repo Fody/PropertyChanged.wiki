@@ -79,7 +79,7 @@ To access the old and new value in the `On_PropertyName_Changed` method, the fol
     {
       public event PropertyChangedEventHandler PropertyChanged;
 
-      [OnChangeMethod(nameof(OnName1Changed))]
+      [OnChangedMethod(nameof(OnName1Changed))]
       public string Name1 { get; set; }
 
       private void OnName1Changed(object oldValue, object newValue)
@@ -87,7 +87,7 @@ To access the old and new value in the `On_PropertyName_Changed` method, the fol
         Debug.WriteLine("Name Changed:" + oldValue + " => " + newValue);
       }
 
-      [OnChangeMethod(nameof(OnName2Changed))]
+      [OnChangedMethod(nameof(OnName2Changed))]
       public string Name2 { get; set; }
 
       private void OnName2Changed(string oldValue, string newValue)
