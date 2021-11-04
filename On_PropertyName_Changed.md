@@ -53,14 +53,14 @@ Note the call to OnNameChanged injected in the setter of the property.
 ## "Referencing" the On_PropertyName_Changed method by attribute
 
 To make usage more clearer, avoid "method is never used" warnings, or allow individual method names, 
-you can link the property and the change method via the `OnChangeMethod` attribute':
+you can link the property and the change method via the `OnChangedMethod` attribute:
 
 ```csharp
     public class Person : INotifyPropertyChanged
     {
       public event PropertyChangedEventHandler PropertyChanged;
 
-      [OnChangeMethod(nameof(OnMyNameChanged))]
+      [OnChangedMethod(nameof(OnMyNameChanged))]
       public string Name { get; set; }
 
       private void OnMyNameChanged()
