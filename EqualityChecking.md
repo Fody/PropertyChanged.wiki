@@ -12,7 +12,7 @@ public string Property1
         if (String.Equals(property1, value))
             return;  
 
-            property1 = value;
+        property1 = value;
         OnPropertyChanged("Property1");
     }
 }
